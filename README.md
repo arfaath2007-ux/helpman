@@ -1,0 +1,2 @@
+# helpman
+AN AI WHICIS FOR MY PERSONAL USE
